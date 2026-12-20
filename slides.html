@@ -1932,7 +1932,7 @@ SOFTWARE.
   <p class="lead" data-from="2">直接传入参数列表。整个路径 <code>path</code> 只占一个参数。</p>
 </div>
 <div class="source filenames">
-  <div class="source-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><div class="stack caption"><span data-only="0">batch_strings_ai.py · 普通样本输出节选</span><span data-only="1">hits.log · 接收端记录</span><span data-from="2">batch_strings_safe.py · 第 16–18 行</span></div></div>
+  <div class="source-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><div class="stack caption"><span data-only="0">原版回放 · 普通样本输出节选</span><span data-only="1">recorded/hits.log · 接收端记录</span><span data-from="2">batch_strings_safe.py · 第 16–19 行</span></div></div>
   <div class="stack">
     <pre data-only="0">=== sample_a.bin ===
 Enter VIP License Key:
@@ -1940,7 +1940,8 @@ VIP Activated!
 Invalid Key!</pre>
     <pre data-only="1">18:02:25  127.0.0.1  GET /  UA=curl/8.23.0</pre>
     <pre data-from="2"><code><span>out <i class="tok-op">=</i> subprocess.<i class="tok-fn">run</i>(</span>
-<span data-focus="2">    [<i class="tok-str">"strings"</i>, <i class="tok-str">"-n"</i>, <i class="tok-str">"4"</i>, <strong>path</strong>], capture_output<i class="tok-op">=</i><i class="tok-kw">True</i>, text<i class="tok-op">=</i><i class="tok-kw">True</i></span>
+<span data-focus="2">    [<i class="tok-str">"strings"</i>, <i class="tok-str">"-n"</i>, <i class="tok-str">"4"</i>, <strong>path</strong>],</span>
+<span>    capture_output<i class="tok-op">=</i><i class="tok-kw">True</i>, text<i class="tok-op">=</i><i class="tok-kw">True</i>, check<i class="tok-op">=</i><i class="tok-kw">True</i></span>
 <span>).stdout</span></code></pre>
   </div>
 </div>
